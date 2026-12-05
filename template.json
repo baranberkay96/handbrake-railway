@@ -1,5 +1,5 @@
 {
-  "name": "HandBrake 1.11 Video Transcoder in Your Browser",
+  "name": "HandBrake Video Transcoder in Your Browser",
   "description": "HandBrake GUI in a browser tab with login, watch folder and file manager.",
   "category": "Other",
   "tags": [
@@ -101,5 +101,6 @@
       }
     }
   },
-  "buckets": []
+  "buckets": [],
+  "idSeed": "HandBrake 1.11 Video Transcoder in Your Browser"
 }

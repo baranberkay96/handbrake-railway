@@ -1,10 +1,10 @@
-# HandBrake 1.11 Video Transcoder in Your Browser: Railway template spec
+# HandBrake Video Transcoder in Your Browser: Railway template spec
 
 ## Listing
 
 | Field | Value |
 |---|---|
-| Name | **HandBrake 1.11 Video Transcoder in Your Browser** |
+| Name | **HandBrake Video Transcoder in Your Browser** |
 | Description | HandBrake GUI in a browser tab with login, watch folder and file manager. (73 chars) |
 | Category | Other |
 | Icon | `https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/handbrake.svg` |
